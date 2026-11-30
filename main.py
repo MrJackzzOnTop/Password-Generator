@@ -22,7 +22,7 @@ logo = ("""
 credits = ("""
                              ____________________________________________
                             |                                            |
-                            | Coded by: https://github.com/MrJackzzOnTop |
+                            |        URL: https://lunaristeam.net        |
                             |____________________________________________|
 """)
 
